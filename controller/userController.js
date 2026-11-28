@@ -25,10 +25,12 @@ export const createUser = async  (req,res) => {
             });
         }
 
+        const hashPassword = await bcrypt.hash(password,10);
+
         const user =  User.create({
             username,
             email,
-            password,
+            password: hashPassword,
             age,
             number
         })
@@ -43,3 +45,13 @@ export const createUser = async  (req,res) => {
         });
     }
 };
+
+
+
+export const userLogin = async (req,res) => {
+    try {
+        
+    } catch (error) {
+        
+    }
+}
