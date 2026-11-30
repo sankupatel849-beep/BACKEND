@@ -23,7 +23,10 @@ const UserSchema = new mongoose.Schema({
   number: {
     type: Number,
     required: true
-  }
+  },
+  refreshToken: {
+    type: String
+}
 
 }, 
 {
